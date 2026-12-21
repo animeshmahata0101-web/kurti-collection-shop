@@ -1,0 +1,76 @@
+export const site = {
+  name: "Kurti Collection",
+  ownerName: "Rani",
+  handle: "@kurti_collection_7788",
+  instagramUrl: "https://www.instagram.com/kurti_collection_7788",
+  // Update with your real 10-digit WhatsApp number prefixed with 91 (e.g., "919876543210")
+  whatsappNumber: "919999999999",
+  isPlaceholderWhatsApp: true,
+  tagline: "Hand-Embroidered Lucknowi Chikankari",
+  description:
+    "Shop pure cotton Lucknowi Chikankari kurtis, scalloped Anarkalis, and 3-piece festive dupatta sets from Rani (@kurti_collection_7788). Cash on Delivery & Pan-India shipping available.",
+  freeShippingThreshold: 1499,
+  shippingCharge: 99,
+  coupons: [
+    {
+      code: "CHIKAN10",
+      label: "10% OFF on your order",
+      type: "percent" as const,
+      value: 10,
+      minOrder: 1499,
+    },
+    {
+      code: "WELCOME150",
+      label: "Flat ₹150 OFF above ₹1,999",
+      type: "flat" as const,
+      value: 150,
+      minOrder: 1999,
+    },
+  ],
+  announcements: [
+    "FREE Pan-India Shipping on orders above ₹1,499",
+    "Use code CHIKAN10 for 10% OFF · Cash on Delivery available",
+    "Easy 7-Day Size Exchange · Order directly on WhatsApp @kurti_collection_7788",
+  ],
+  sizeChart: [
+    { size: "36", label: "S", bust: "36", waist: "32", hip: "39", length: "44" },
+    { size: "38", label: "M", bust: "38", waist: "34", hip: "41", length: "44" },
+    { size: "40", label: "L", bust: "40", waist: "36", hip: "43", length: "45" },
+    { size: "42", label: "XL", bust: "42", waist: "38", hip: "45", length: "45" },
+    { size: "44", label: "2XL", bust: "44", waist: "40", hip: "47", length: "46" },
+  ],
+  testimonials: [
+    {
+      id: "rev-1",
+      name: "Pooja Sharma",
+      city: "Jaipur",
+      product: "Crimson Sequin Chikankari Set",
+      rating: 5,
+      text: "The modal cotton feels super soft and the sequin work looks rich without being loud. Fits true to size 38!",
+    },
+    {
+      id: "rev-2",
+      name: "Ananya Verma",
+      city: "Bengaluru",
+      product: "Rani Pink Scalloped Anarkali",
+      rating: 5,
+      text: "Wore this for a family pooja and got so many compliments. Scallop cutwork on the neckline is really neat.",
+    },
+    {
+      id: "rev-3",
+      name: "Meera Nair",
+      city: "Pune",
+      product: "Midnight Black Chikankari Set",
+      rating: 5,
+      text: "Ordered via WhatsApp COD and received in 4 days. Black-on-black threadwork looks very classy for evening dinners.",
+    },
+    {
+      id: "rev-4",
+      name: "Sneha Patel",
+      city: "Ahmedabad",
+      product: "Sunlit Mustard Kurti & Palazzo",
+      rating: 5,
+      text: "Perfect breathable cotton for Haldi and summer office wear. Zero color bleed after first gentle wash.",
+    },
+  ],
+};
