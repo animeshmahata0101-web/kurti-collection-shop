@@ -4,8 +4,8 @@ export const site = {
   handle: "@kurti_collection_7788",
   instagramUrl: "https://www.instagram.com/kurti_collection_7788",
   // Update with your real 10-digit WhatsApp number prefixed with 91 (e.g., "919876543210")
-  whatsappNumber: "919999999999",
-  isPlaceholderWhatsApp: true,
+  whatsappNumber: "918955137985",
+  isPlaceholderWhatsApp: false,
   tagline: "Hand-Embroidered Lucknowi Chikankari",
   description:
     "Shop pure cotton Lucknowi Chikankari kurtis, scalloped Anarkalis, and 3-piece festive dupatta sets from Rani (@kurti_collection_7788). Cash on Delivery & Pan-India shipping available.",
